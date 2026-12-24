@@ -16,7 +16,7 @@
       <img src="assets/links/projects-light.svg" height="34" alt="Projects">
     </picture>
   </a>
-  <a href="mailto:naman.ostwal54321@gmail.com">
+  <a href="mailto:naman.ostwal12345@gmail.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/links/email-dark.svg">
       <img src="assets/links/email-light.svg" height="34" alt="Email">
