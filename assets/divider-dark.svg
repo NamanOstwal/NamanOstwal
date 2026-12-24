@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 18" width="900" height="18" role="img" aria-label="Section divider">
+<title>Section divider</title>
+<style>
+.p{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="860" y2="0"><stop offset="0%" stop-color="#263B30" stop-opacity="0"/><stop offset="42%" stop-color="#4ADE80" stop-opacity="0.72"/><stop offset="58%" stop-color="#4ADE80" stop-opacity="0.72"/><stop offset="100%" stop-color="#263B30" stop-opacity="0"/></linearGradient></defs>
+<line x1="40" y1="9" x2="860" y2="9" stroke="url(#g)" stroke-width="1.2"/><circle class="p" cx="450" cy="9" r="3" fill="#4ADE80"/>
+</svg>
