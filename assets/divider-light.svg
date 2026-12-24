@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img">
+<title>Divider</title>
+<style>
+.r{stroke-dasharray:70 800;animation:r 6s linear infinite}
+@keyframes r{from{stroke-dashoffset:70}to{stroke-dashoffset:-800}}
+.d{transform-origin:450px 20px;animation:d 3s ease-in-out infinite}
+@keyframes d{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="410" y2="0"><stop offset="0" stop-color="#8A5A00" stop-opacity="0"/><stop offset="1" stop-color="#8A5A00"/></linearGradient><linearGradient id="b" gradientUnits="userSpaceOnUse" x1="840" y1="0" x2="490" y2="0"><stop offset="0" stop-color="#8A5A00" stop-opacity="0"/><stop offset="1" stop-color="#8A5A00"/></linearGradient></defs>
+<path d="M60 20L410 20.01" stroke="url(#a)" stroke-width="2"/><path d="M490 20.01L840 20" stroke="url(#b)" stroke-width="2"/><path class="r" d="M424 20H60" fill="none" stroke="#C2281D" stroke-width="2.5" stroke-linecap="round"/><path class="r" d="M476 20H840" fill="none" stroke="#C2281D" stroke-width="2.5" stroke-linecap="round"/><polygon points="414,20 432,10 438,20 432,30" fill="#8A5A00"/><polygon points="486,20 468,10 462,20 468,30" fill="#8A5A00"/><polygon points="450,11 459,20 450,29 441,20" fill="#C2281D" class="d"/>
+</svg>

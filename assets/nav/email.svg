@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 42" width="134" height="42" role="img">
+<title>Email</title>
+<style>
+.u{animation:u 3s ease-in-out infinite}@keyframes u{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs></defs>
+<path d="M9.15 0.75H124.85L133.25 9.15V32.85L124.85 41.25H9.15L0.75 32.85V9.15Z" fill="#161B22"/><path d="M9.15 .75H47.040000000000006V41.25H9.15L.75 32.85V9.15Z" fill="#FF4E42" fill-opacity=".16"/><path d="M9.15 0.75H124.85L133.25 9.15V32.85L124.85 41.25H9.15L0.75 32.85V9.15Z" fill="none" stroke="#FF4E42" stroke-opacity="0.8" stroke-width="1.5"/><path class="u" d="M47.040000000000006 40.8H124.6" stroke="#FF4E42" stroke-width="2.4"/><g transform="translate(14.4312 10.5) scale(0.875)" fill="none" stroke="#FF4E42" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></g><path fill="#E6EDF3" d="M69.9 24.7 70 25 69.9 27.2H61.8L62 23.6L61.8 15H70L70.1 15.3L69.9 17.5L67 17.4L64.9 17.4L64.8 19.9H66.8L68.8 19.8L69 20.1L68.8 22.3L66.6 22.3H64.8L64.8 23.3L64.8 24.8L66.8 24.9ZM85.8 27.2H83.1L82.9 23.5L82.6 19.5H82.4L80 26H77.6L75.5 19.5H75.3L74.9 23.2L74.7 27.2H72.1L73.4 15H76.9L77.3 16.8L78.9 22H79.1L80.8 16.9L81.3 15H84.8ZM99 27.2H95.9L95.5 25.5L95.4 24.8L93.2 24.7L91.3 24.8L91.1 25.3L90.8 27.2H87.8L91.7 15H95.4ZM94.8 22.5 93.6 17.8H93.4L92 22.5L93.4 22.5ZM104.6 23.3 104.7 27.2H101.7L101.8 23.6L101.7 15H104.8ZM115.6 25 115.4 27.2H108.5L108.7 23.6L108.5 15H111.6L111.4 23.3L111.5 24.7H115.4Z"/>
+</svg>

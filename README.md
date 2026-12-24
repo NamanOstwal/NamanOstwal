@@ -1,8 +1,3 @@
-<!--
-  Replace every [GITHUB_USERNAME] below with your GitHub handle (find and replace all).
-  They only appear in the Live Telemetry section and the GitHub button.
--->
-
 <p align="center">
   <img src="assets/hero-banner.svg" width="100%" alt="Naman Ostwal, Software Engineer. Backend, distributed systems and competitive programming.">
 </p>
@@ -37,7 +32,7 @@ I'm Naman. I've spent two summers at **Uber**, first making a payment workflow f
 <p align="center">
   <a href="https://in.linkedin.com/in/naman-ostwal-918894230"><img src="assets/nav/linkedin.svg" height="38" alt="LinkedIn"></a>
   <a href="mailto:naman.ostwal54321@gmail.com"><img src="assets/nav/email.svg" height="38" alt="Email"></a>
-  <a href="https://github.com/[GITHUB_USERNAME]"><img src="assets/nav/github.svg" height="38" alt="GitHub"></a>
+  <a href="https://github.com/NamanOstwal"><img src="assets/nav/github.svg" height="38" alt="GitHub"></a>
   <a href="https://alpha-one-pvt.vercel.app/"><img src="assets/nav/alphaone.svg" height="38" alt="Play AlphaOne"></a>
   <!-- No portfolio link in the resume. When you have one, add the URL and uncomment:
   <a href="https://YOUR-PORTFOLIO"><img src="assets/nav/portfolio.svg" height="38" alt="Portfolio"></a>
@@ -264,27 +259,26 @@ rollout: 1% to 50%
   </picture>
 </h3>
 
-<!-- These images appear after the first run of .github/workflows/dragon-snake.yml -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/stats-dark.svg">
-    <img src="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/stats-light.svg" height="170" alt="GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/stats-light.svg" height="170" alt="GitHub stats">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/langs-dark.svg">
-    <img src="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/langs-light.svg" height="170" alt="Most used languages">
-  </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/streak-dark.svg">
-    <img src="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/streak-light.svg" alt="GitHub contribution streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/langs-dark.svg">
+    <img src="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/langs-light.svg" height="170" alt="Most used languages">
   </picture>
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/dragon-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/[GITHUB_USERNAME]/[GITHUB_USERNAME]/output/dragon-snake-light.svg" width="100%" alt="A golden serpent eating its way through my contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/streak-dark.svg">
+    <img src="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/streak-light.svg" alt="GitHub contribution streak">
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/dragon-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/NamanOstwal/NamanOstwal/output/dragon-snake-light.svg" width="100%" alt="A golden serpent eating its way through my contribution graph">
   </picture>
 </p>
 
